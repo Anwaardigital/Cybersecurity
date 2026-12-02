@@ -251,9 +251,13 @@
   </url>
   <url>
     <loc>https://cybersechub.anwaardigital.com/certificate.html</loc>
-  <url><loc>https://cybersechub.anwaardigital.com/verify.html</loc>
-    <lastmod>2026-11-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
     <lastmod>2026-11-05</lastmod>
+  </url>
+  <url>
+    <loc>https://cybersechub.anwaardigital.com/verify.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://cybersechub.anwaardigital.com/breach-news.html</loc>
@@ -758,5 +762,13 @@
   <url>
     <loc>https://cybersechub.anwaardigital.com/ur/how-to-secure-iphone-apple-id-2026-guide.html</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://cybersechub.anwaardigital.com/basics/remote-work-security-guide-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://cybersechub.anwaardigital.com/ur/remote-work-security-guide-2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
 </urlset>
