@@ -35,6 +35,13 @@
 <li>Correct answers earn 100 points each. Get all 3 right to capture the flag.</li>
 </ol>
 </div>
+<div class="howto">
+<h3>About this mission</h3>
+<p style="color:#b5b5bc">You read three short code snippets and find the security flaw in each one. The first builds a database query by gluing user input straight into the SQL string — an attacker can type ' OR '1'='1 and read every user in the database, and the fix is to use parameterized queries instead. The second hardcodes a secret API key in the source code, where anyone who sees the code owns the key — the fix is environment variables, and rotating any key that was ever exposed. The third lets anyone open /admin/delete-user and delete users with no login and no permission check — the fix is to require an admin login before any dangerous action. Each correct answer earns 100 points.</p>
+<h3>Why it matters</h3>
+<p style="color:#b5b5bc">Most real breaches do not come from exotic zero-day exploits. They come from small, ordinary coding mistakes like these three — a query built from raw input, a secret pasted into code, a dangerous page with no login check. Learning to read code the way an attacker reads it is one of the most valuable skills in cybersecurity: it makes you write safer code, review other people's code with sharper eyes, and understand exactly why secure coding rules exist. Whether you become a developer, a tester, or a defender, the habit of asking what could go wrong in every line is what keeps systems safe.</p>
+</div>
+
 <div class="code" id="codeBox"></div>
 <div class="opts" id="optsBox"></div>
 <div class="verdict" id="verdict"></div>
