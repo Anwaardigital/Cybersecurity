@@ -1,0 +1,12 @@
+# CyberSec Hub
+
+> CyberSec Hub is a free cybersecurity learning platform by Malik Anwaar, with guides, exams, missions, certificates and tools in English and Urdu.
+
+Homepage: https://cybersechub.anwaardigital.com
+
+## Key pages
+
+- [CyberSec Hub homepage](https://cybersechub.anwaardigital.com): guides, exams, missions and tools
+- [Anwaar Digital](https://anwaardigital.com): free Android apps and Anwaar AI
+- [Free Tools](https://freetools.anwaardigital.com): 129 free browser tools
+- [GlobalStream](https://globalstream.anwaardigital.com): live news, weather and rates
