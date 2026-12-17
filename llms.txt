@@ -1,12 +1,32 @@
 # CyberSec Hub
 
-> CyberSec Hub is a free cybersecurity learning platform by Malik Anwaar, with guides, exams, missions, certificates and tools in English and Urdu.
+> CyberSec Hub is a free cybersecurity learning platform by Malik Muhammad Anwaar (Anwaar Digital), teaching cybersecurity the ethical, legal and defensive way in English and Urdu. It offers in-depth guides, step-by-step learning paths, practice missions, 15 exams with a certificate, a 200-term glossary, and free browser-based security tools. No signup is needed to start learning.
 
-Homepage: https://cybersechub.anwaardigital.com
+Last updated: 17 December 2026
+Homepage: https://cybersechub.anwaardigital.com/
+Sitemap: https://cybersechub.anwaardigital.com/sitemap.xml
+
+## About and ethics
+
+- Founder: Malik Muhammad Anwaar — Islamic Scholar | AI Product Builder | Website & Android App Developer | Cybersecurity & SEO Specialist | Founder, Anwaar Digital.
+- Ethical rule: only test systems you own or have written permission to test. Penetration testing and ethical hacking on this site are taught for defensive security education and authorized testing only. Unauthorized hacking is illegal in Pakistan and worldwide.
+- Audience: beginners, students, home users, creators, and people preparing for a cybersecurity career.
 
 ## Key pages
 
-- [CyberSec Hub homepage](https://cybersechub.anwaardigital.com): guides, exams, missions and tools
-- [Anwaar Digital](https://anwaardigital.com): free Android apps and Anwaar AI
-- [Free Tools](https://freetools.anwaardigital.com): 129 free browser tools
-- [GlobalStream](https://globalstream.anwaardigital.com): live news, weather and rates
+- [CyberSec Hub homepage](https://cybersechub.anwaardigital.com/): guides, learning paths, missions, exams and free tools
+- [About CyberSec Hub](https://cybersechub.anwaardigital.com/about.html): mission, ethics, and the founder
+- [Cybersecurity FAQ](https://cybersechub.anwaardigital.com/faq.html): 20 honest answers for beginners
+- [Learning Paths](https://cybersechub.anwaardigital.com/learning-path.html): step-by-step roadmaps for beginners, ethical hacking careers, home users and creators
+- [What Is Cybersecurity?](https://cybersechub.anwaardigital.com/basics/what-is-cybersecurity.html): complete beginner guide
+- [What Is Penetration Testing?](https://cybersechub.anwaardigital.com/hacking/what-is-penetration-testing.html): ethical, authorized testing explained for defense
+- [Cybersecurity Glossary](https://cybersechub.anwaardigital.com/glossary.html): 200 terms explained simply
+- [Exams](https://cybersechub.anwaardigital.com/exams/): 15 free exams in 3 phases, certificate on completion
+- [Security Tools](https://cybersechub.anwaardigital.com/sectools/): free browser-based security tools
+- [Urdu section](https://cybersechub.anwaardigital.com/ur/): cybersecurity guides in Urdu
+
+## Sister websites by Anwaar Digital
+
+- [Anwaar Digital](https://anwaardigital.com/): free Android apps, Windows software and Anwaar AI
+- [Free Tools](https://freetools.anwaardigital.com/): 129 free browser tools
+- [GlobalStream](https://globalstream.anwaardigital.com/): live news, weather, rates and flight map
