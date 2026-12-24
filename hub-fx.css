@@ -16,20 +16,20 @@ main,header,footer,nav,section{position:relative;z-index:1}
 #hubSoundBtn{position:fixed;right:14px;bottom:14px;z-index:99998;background:#140607;color:#fff;
  border:1px solid var(--hub-red);border-radius:999px;padding:9px 14px;font-size:13px;cursor:pointer;
  box-shadow:0 0 14px rgba(255,42,42,.45)}
-#hubHolo{position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.93);display:none;
- align-items:center;justify-content:center;flex-direction:column;padding:20px;box-sizing:border-box}
+#hubHolo{position:fixed;left:0;top:0;width:100vw;height:100dvh;z-index:100000;background:rgba(0,0,0,.93);display:none;
+ align-items:center;justify-content:center;flex-direction:column;padding:16px;box-sizing:border-box;overflow:hidden}
 #hubHolo.on{display:flex}
-#hubHolo .frame{width:min(92vw,560px);border:1px solid var(--hub-red);border-radius:16px;background:#070708;
+#hubHolo .frame{box-sizing:border-box;width:min(92vw,560px);max-width:calc(100vw - 32px);min-width:0;flex:0 1 auto;border:1px solid var(--hub-red);border-radius:16px;background:#070708;
  box-shadow:0 0 50px rgba(255,42,42,.55),inset 0 0 40px rgba(255,42,42,.12);padding:18px;position:relative;overflow:hidden;
  animation:hubZoom .45s ease-out}
 @keyframes hubZoom{from{transform:scale(.82);opacity:0}to{transform:scale(1);opacity:1}}
 #hubHolo .scan{position:absolute;left:0;right:0;height:3px;background:var(--hub-red);
  box-shadow:0 0 18px var(--hub-red);animation:hubScan .9s linear infinite alternate}
 @keyframes hubScan{from{top:4%}to{top:94%}}
-#hubHolo h3{color:#fff;margin:0 0 4px;font-size:20px}
-#hubHolo p{color:#ffb3b3;margin:0 0 12px;font-size:14px}
+#hubHolo h3{color:#fff;margin:0 0 4px;font-size:20px;overflow-wrap:anywhere;text-align:center}
+#hubHolo p{color:#ffb3b3;margin:0 0 12px;font-size:14px;overflow-wrap:anywhere;text-align:center}
 #hubTerm{background:#000;border:1px solid #331114;border-radius:10px;padding:12px;min-height:150px;
- font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.55;overflow:hidden;white-space:pre-wrap}
+ font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.55;overflow:hidden;white-space:pre-wrap;overflow-wrap:anywhere;box-sizing:border-box;max-width:100%}
 #hubHolo img.sk{width:74px;height:74px;border-radius:50%;object-fit:cover;border:2px solid var(--hub-red);
  display:block;margin:0 auto 10px;box-shadow:0 0 24px rgba(255,42,42,.8)}
 .hub-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;max-width:1120px;margin:18px auto;padding:0 18px}
@@ -61,3 +61,7 @@ canvas.hub-canvas{max-width:100%;border:1px solid rgba(255,42,42,.6);border-radi
 .hub-input{width:100%;box-sizing:border-box;padding:14px;border-radius:12px;border:1px solid #3a3a42;
  background:#0b0b0d;color:#fff;font-size:16px;margin:8px 0}
 @media (prefers-reduced-motion:reduce){#hubHolo .frame,#hubHolo .scan{animation:none}}
+
+/* footer floats overlap fix 24 Dec: fixed buttons must not cover footer text */
+footer{padding-bottom:130px!important}
+footer .social,footer .socials,footer .footer-social{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
