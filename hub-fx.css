@@ -76,3 +76,22 @@ html,body{overflow-x:clip;max-width:100%}
 .wa-float{bottom:82px!important}
 .ai-btn{bottom:62px!important}
 .backtop{bottom:126px!important}
+
+/* light theme fix 24 Dec: Hub hamesha laal+kaala, light me bhi text parha jaye */
+body.light{background:#050505!important;color:#f5f5f5!important}
+body.light .navbar,body.light .footer,body.light header,body.light nav{background:#050505!important;color:#f5f5f5!important}
+body.light h1,body.light h2,body.light h3,body.light h4,body.light .brand,body.light .footer-brand{color:#fff!important}
+body.light p,body.light li,body.light .sub,body.light .trust,body.light .sec-head p,body.light .footer p,body.light .copyright{color:#d8d8d8!important}
+body.light .nav-links a,body.light .footer-links a{color:#f0f0f0!important}
+body.light .room,body.light .mis,body.light .cat-card,body.light .exam-phase,body.light .art-card,body.light .tip-day,body.light .linkcheck-promo,body.light .hub-progress,body.light .dev-card,body.light .newsletter{background:#111114!important;border-color:rgba(255,42,42,.45)!important;color:#f5f5f5!important}
+
+body.light .quizbox,body.light .cat-card,body.light .art-card,body.light .exam-phase,body.light .room,body.light .mis,body.light .tip-day,body.light .linkcheck-promo,body.light .hub-progress,body.light .dev-card,body.light .newsletter,body.light .hub-card,body.light .hub-panel{background:#111114!important;color:#f5f5f5!important;border-color:rgba(255,42,42,.45)!important}
+body.light .quizbox h2,body.light .quizbox h3,body.light .cat-card h3,body.light .art-card h3,body.light .exam-phase h3,body.light .dev-card h3,body.light .hub-card h3{color:#fff!important}
+body.light .quizbox p,body.light .cat-card p,body.light .art-card p,body.light .exam-phase p,body.light .dev-card p,body.light .hub-card p{color:#d8d8d8!important}
+body.light button{color:#fff!important}
+body.light input{background:#0b0b0d!important;color:#fff!important;border-color:#3a3a42!important}
+
+body.light .stats b{color:#fff!important}
+body.light .stats span{color:#d8d8d8!important}
+body.light .hero{background:#050505!important;color:#f5f5f5!important}
+body.light .direct-answer{background:rgba(255,42,42,.10)!important;color:#f5f5f5!important}
