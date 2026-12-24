@@ -1,8 +1,8 @@
 # CyberSec Hub
 
-> CyberSec Hub is a free cybersecurity learning platform by Malik Muhammad Anwaar (Anwaar Digital), teaching cybersecurity the ethical, legal and defensive way in English and Urdu. It offers in-depth guides, step-by-step learning paths, practice missions, 15 exams with a certificate, a 200-term glossary, free browser-based security tools, and 451 free ethical hacking books (PDF and audio) in English, Urdu and Hindi sections. No signup is needed to start learning.
+> CyberSec Hub is a free cybersecurity learning platform by Malik Muhammad Anwaar (Anwaar Digital), teaching cybersecurity the ethical, legal and defensive way in English and Urdu. It offers in-depth guides, step-by-step learning paths, practice missions, 15 exams with a certificate, a 200-term glossary, free browser-based security tools, and 451 free ethical hacking books (PDF and audio) in English, Urdu and Hindi sections. No signup is needed to start learning. Every guide page begins with a short direct-answer summary for quick reading and AI citation.
 
-Last updated: 22 December 2026
+Last updated: 24 December 2026
 Homepage: https://cybersechub.anwaardigital.com/
 Sitemap: https://cybersechub.anwaardigital.com/sitemap.xml
 
