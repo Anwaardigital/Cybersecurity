@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Score | CyberSec Hub</title>
+<meta name="description" content="Get your security score out of 100 and the first things to fix.">
+<link rel="canonical" href="https://cybersechub.anwaardigital.com/security-score.html">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/hub-fx.css">
+</head><body>
+<nav><a href="/">CyberSec Hub</a> | <a href="/daily-challenge.html">Daily Challenge</a> |
+<a href="/my-progress.html">My Progress</a> | <a href="/security-score.html">Security Score</a> |
+<a href="/exams/">Exams</a> | <a href="/missions/">Missions</a> | <a href="/ur/">Urdu</a></nav>
+<main class="hub-page">
+<h1>My Security <span>Score</span></h1>
+<p class="direct-answer">Answer 10 simple questions and get your security score out of 100, with the first things to fix. Then share your skull score picture on WhatsApp status, Facebook, Instagram, LinkedIn, Messenger or Twitter.</p>
+<div class="hub-panel" id="ssBox"></div>
+<div class="hub-panel" id="ssResult" style="display:none">
+<div class="hub-big" id="ssScore"></div>
+<p id="ssBand"></p><h3>Fix these first</h3><ol id="ssFix"></ol>
+<h2>Share your score</h2><div id="ssShare"></div>
+</div>
+<script>
+var QS=[
+["Do you use a different password for every account?","Use unique passwords, a password manager helps."],
+["Is 2FA on for your email and bank?","Turn on two-factor authentication today."],
+["Is your phone screen locked with PIN or fingerprint?","Set a strong screen lock."],
+["Do you update your phone and apps quickly?","Turn on automatic updates."],
+["Can you spot a phishing message before clicking?","Check sender address and link spelling."],
+["Do you avoid banking on public WiFi?","Avoid sensitive logins on public WiFi or use a VPN."],
+["Is your important data backed up in another place?","Keep a backup copy outside the phone."],
+["Do you check app permissions before installing?","Remove permissions an app does not need."],
+["Would you refuse to share an OTP with anyone?","Never share OTP codes, banks never ask."],
+["Is antivirus / Play Protect on and working?","Keep built-in protection on and scan monthly."]
+];
+var box=document.getElementById('ssBox'), answers=new Array(QS.length).fill(null);
+QS.forEach(function(q,i){
+  var d=document.createElement('div');
+  d.innerHTML='<p><strong>'+(i+1)+'. '+q[0]+'</strong></p>';
+  ['Yes','No'].forEach(function(label){
+    var b=document.createElement('button'); b.className='hub-opt'; b.textContent=label;
+    b.onclick=function(){
+      answers[i]=(label==='Yes');
+      d.querySelectorAll('button').forEach(function(x){x.classList.remove('right');});
+      b.classList.add('right'); check();
+    };
+    d.appendChild(b);
+  });
+  box.appendChild(d);
+});
+function check(){
+  if(answers.indexOf(null)>=0)return;
+  var yes=answers.filter(Boolean).length, score=yes*10;
+  var band=score>=80?'STRONG':(score>=50?'MEDIUM RISK':'HIGH RISK - fix today');
+  document.getElementById('ssResult').style.display='block';
+  document.getElementById('ssScore').innerHTML=score+'<span>/100</span>';
+  document.getElementById('ssBand').textContent='Your level: '+band;
+  var fix=document.getElementById('ssFix'); fix.innerHTML='';
+  QS.forEach(function(q,i){ if(!answers[i]){var li=document.createElement('li');li.textContent=q[1];fix.appendChild(li);} });
+  if(yes===QS.length)fix.innerHTML='<li>Excellent. Keep learning with the daily challenge.</li>';
+  if(window.HubFX)HubFX.set('hub_security_score',score);
+  if(window.HubSFX)HubSFX.success();
+  if(window.HubShare)HubShare.mount(document.getElementById('ssShare'),
+    {title:'MY SECURITY SCORE',score:score+'/100',line:band+' - CyberSec Hub'});
+  document.getElementById('ssResult').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</main>
+<footer class="hub-page" style="text-align:center">
+<p><a href="https://anwaardigital.com/">Anwaar Digital</a> |
+<a href="https://freetools.anwaardigital.com/">Anwaar Free Tools</a> |
+<a href="https://cybersechub.anwaardigital.com/">CyberSec Hub</a> |
+<a href="https://globalstream.anwaardigital.com/">GlobalStream</a></p>
+<p>Developed by <strong style="color:#ff2a2a">Malik Muhammad Anwaar</strong></p>
+<p>Last updated: 24 December 2026</p></footer>
+<script src="/cookie-consent.js"></script>
+</body></html>

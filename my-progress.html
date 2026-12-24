@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Progress | CyberSec Hub</title>
+<meta name="description" content="Your CyberSec Hub points, level and streak saved in your browser.">
+<link rel="canonical" href="https://cybersechub.anwaardigital.com/my-progress.html">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/hub-fx.css">
+</head><body>
+<nav><a href="/">CyberSec Hub</a> | <a href="/daily-challenge.html">Daily Challenge</a> |
+<a href="/my-progress.html">My Progress</a> | <a href="/security-score.html">Security Score</a> |
+<a href="/exams/">Exams</a> | <a href="/missions/">Missions</a> | <a href="/ur/">Urdu</a></nav>
+<main class="hub-page">
+<h1>My <span>Progress</span></h1>
+<p class="direct-answer">Your CyberSec Hub points, level and streak, saved in your own browser. No signup, nothing is uploaded. Earn points from the daily challenge, exams and missions.</p>
+<div class="hub-panel">
+<div class="hub-big" id="mpPoints">0 <span>points</span></div>
+<p id="mpLevel"></p>
+<div class="hub-bar"><i id="mpBar" style="width:0%"></i></div>
+<p id="mpNext"></p>
+<p id="mpStreak"></p>
+</div>
+<div class="hub-panel"><h2>Share your progress</h2><div id="mpShare"></div></div>
+<p><a class="hub-btn" href="/daily-challenge.html">Today's challenge</a>
+<a class="hub-btn ghost" href="/security-score.html">Security score</a>
+<a class="hub-btn ghost" href="/exams/">Exams</a></p>
+<script>
+function render(){
+  var pts=window.HubFX?HubFX.points():0;
+  var level=Math.floor(pts/500)+1, into=pts%500;
+  document.getElementById('mpPoints').innerHTML=pts+' <span>points</span>';
+  document.getElementById('mpLevel').textContent='Level '+level;
+  document.getElementById('mpBar').style.width=(into/5)+'%';
+  document.getElementById('mpNext').textContent=(500-into)+' points to Level '+(level+1);
+  var streak=0; try{streak=parseInt(localStorage.getItem('hub_dc_streak')||'0',10);}catch(e){}
+  document.getElementById('mpStreak').textContent='Daily challenge streak: '+streak+' day(s)';
+  if(window.HubShare)HubShare.mount(document.getElementById('mpShare'),
+    {title:'LEVEL '+level+' REACHED',score:String(pts),line:'points on CyberSec Hub'});
+}
+window.addEventListener('load',function(){setTimeout(render,300);});
+</script>
+</main>
+<footer class="hub-page" style="text-align:center">
+<p><a href="https://anwaardigital.com/">Anwaar Digital</a> |
+<a href="https://freetools.anwaardigital.com/">Anwaar Free Tools</a> |
+<a href="https://cybersechub.anwaardigital.com/">CyberSec Hub</a> |
+<a href="https://globalstream.anwaardigital.com/">GlobalStream</a></p>
+<p>Developed by <strong style="color:#ff2a2a">Malik Muhammad Anwaar</strong></p>
+<p>Last updated: 24 December 2026</p></footer>
+<script src="/cookie-consent.js"></script>
+</body></html>

@@ -101,3 +101,19 @@
     showBanner();
   };
 })();
+
+/* CyberSec Hub skull FX loader (24 Dec 2026): red/black skull theme on every page */
+(function () {
+  if (window.__hubFxLoader) return; window.__hubFxLoader = true;
+  var css = document.createElement('link');
+  css.rel = 'stylesheet'; css.href = '/hub-fx.css';
+  document.head.appendChild(css);
+  function load(src, next) {
+    var s = document.createElement('script'); s.src = src;
+    s.onload = next || function () {}; s.onerror = next || function () {};
+    document.head.appendChild(s);
+  }
+  load('/hub-mascot.js', function () {
+    load('/hub-share.js', function () { load('/hub-fx.js'); });
+  });
+})();

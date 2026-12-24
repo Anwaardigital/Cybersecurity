@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share Picture | CyberSec Hub</title>
+<meta name="description" content="Make and share your CyberSec Hub skull picture.">
+<link rel="canonical" href="https://cybersechub.anwaardigital.com/share.html">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/hub-fx.css">
+</head><body>
+<nav><a href="/">CyberSec Hub</a> | <a href="/daily-challenge.html">Daily Challenge</a> |
+<a href="/my-progress.html">My Progress</a> | <a href="/security-score.html">Security Score</a> |
+<a href="/exams/">Exams</a> | <a href="/missions/">Missions</a> | <a href="/ur/">Urdu</a></nav>
+<main class="hub-page">
+<h1>Share Your <span>Skull Picture</span></h1>
+<p class="direct-answer">Make a CyberSec Hub skull picture with your name and score, in WhatsApp status size and square size for Facebook, Instagram and LinkedIn. Download it or share it to WhatsApp, Messenger and Twitter.</p>
+<div class="hub-panel"><div id="shBox"></div></div>
+<p><a class="hub-btn" href="/daily-challenge.html">Daily challenge</a>
+<a class="hub-btn ghost" href="/security-score.html">Security score</a>
+<a class="hub-btn ghost" href="/certificate.html">Certificate</a></p>
+<script>
+window.addEventListener('load',function(){setTimeout(function(){
+  var pts=window.HubFX?HubFX.points():0;
+  var score=window.HubFX?HubFX.get('hub_security_score',null):null;
+  if(window.HubShare)HubShare.mount(document.getElementById('shBox'),
+    {title:'CYBERSEC HUB LEARNER',score:score!==null?(score+'/100'):(pts+' pts'),
+     line:'Learn cybersecurity free - no signup'});
+},300);});
+</script>
+</main>
+<footer class="hub-page" style="text-align:center">
+<p><a href="https://anwaardigital.com/">Anwaar Digital</a> |
+<a href="https://freetools.anwaardigital.com/">Anwaar Free Tools</a> |
+<a href="https://cybersechub.anwaardigital.com/">CyberSec Hub</a> |
+<a href="https://globalstream.anwaardigital.com/">GlobalStream</a></p>
+<p>Developed by <strong style="color:#ff2a2a">Malik Muhammad Anwaar</strong></p>
+<p>Last updated: 24 December 2026</p></footer>
+<script src="/cookie-consent.js"></script>
+</body></html>

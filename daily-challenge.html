@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Challenge | CyberSec Hub</title>
+<meta name="description" content="One cybersecurity question every day. Earn points, keep your streak, share your skull picture.">
+<link rel="canonical" href="https://cybersechub.anwaardigital.com/daily-challenge.html">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/hub-fx.css">
+</head><body>
+<nav><a href="/">CyberSec Hub</a> | <a href="/daily-challenge.html">Daily Challenge</a> |
+<a href="/my-progress.html">My Progress</a> | <a href="/security-score.html">Security Score</a> |
+<a href="/exams/">Exams</a> | <a href="/missions/">Missions</a> | <a href="/ur/">Urdu</a></nav>
+<main class="hub-page">
+<h1>Daily <span>Challenge</span></h1>
+<p class="direct-answer">One new cybersecurity question every day on CyberSec Hub. Answer it, earn 100 points, keep your streak alive, and share your skull picture on WhatsApp status, Facebook, Instagram, LinkedIn, Messenger or Twitter. Free, no signup.</p>
+<div class="hub-panel">
+<p id="dcMeta"></p>
+<h2 id="dcQ">Loading today's challenge...</h2>
+<div id="dcOpts"></div>
+<p id="dcMsg"></p>
+</div>
+<div class="hub-panel" id="dcShare" style="display:none">
+<h2>Share your win</h2><div id="dcShareBox"></div>
+</div>
+<p><a class="hub-btn ghost" href="/my-progress.html">My progress</a>
+<a class="hub-btn ghost" href="/security-score.html">My security score</a></p>
+<script>
+var BANK=[
+["What is phishing?",["A fake message that steals your password","A fishing game","A type of firewall"],0],
+["Which password is strongest?",["password123","Your date of birth","A long random passphrase"],2],
+["What does 2FA do?",["Makes internet faster","Adds a second lock to your account","Deletes old emails"],1],
+["A stranger sends a link saying you won a prize. You should?",["Click quickly","Check the sender and do not click","Forward it to friends"],1],
+["What is malware?",["Harmful software","A computer brand","A strong password"],0],
+["Public WiFi is safest when you?",["Do banking on it","Use a VPN or avoid sensitive logins","Turn off your password"],1],
+["What does HTTPS mean?",["The connection is encrypted","The site is always honest","The site is free"],0],
+["Your account password should be?",["Same everywhere","Unique for every account","Your phone number"],1],
+["What is ransomware?",["Software that locks files and demands money","A free antivirus","A backup tool"],0],
+["An update popup outside the official app store is?",["Always safe","Suspicious, ignore it","Required"],1],
+["What is a firewall?",["A wall of fire","A guard that filters network traffic","A password manager"],1],
+["Social engineering means?",["Building bridges","Tricking people to reveal secrets","Making friends online"],1],
+["Before installing an app you should check?",["Only its colour","Permissions and reviews","Nothing"],1],
+["A strong backup rule is?",["One copy on same phone","Copies in more than one place","No backup needed"],1],
+["What is ethical hacking?",["Hacking anyone for fun","Testing with written permission to fix weaknesses","Stealing passwords"],1],
+["Your OTP code should be shared with?",["Bank staff on call","Nobody, ever","Friends"],1],
+["What is a VPN?",["A private encrypted tunnel for your traffic","A virus","A video app"],0],
+["A padlock in the browser address bar means?",["Site cannot be fake","Connection is encrypted","Site is government approved"],1],
+["Which is a sign of a fake login page?",["Wrong spelling in the web address","Bright colours","Fast loading"],0],
+["What should you do after a data breach email?",["Ignore it","Change password and turn on 2FA","Reply with your password"],1],
+["What is brute force?",["Trying many passwords until one works","Breaking a keyboard","A strong lock"],0],
+["Antivirus mainly helps by?",["Detecting and removing harmful software","Making passwords","Speeding WiFi"],0],
+["What is a cookie in a browser?",["A snack","Small data a site stores in your browser","A virus always"],1],
+["Screen lock on your phone protects against?",["Rain","Someone using your phone without permission","Low battery"],1],
+["What is SQL injection?",["A database attack using crafted input","A medicine","A network cable"],0],
+["Penetration testing is legal when?",["Done secretly","Done with written permission","Done at night"],1],
+["What does a password manager do?",["Stores strong unique passwords safely","Shares passwords","Deletes accounts"],0],
+["A QR code from a stranger could?",["Open a harmful link","Always be safe","Charge your phone"],0],
+["What is two-factor authentication code from an app safer than SMS?",["Apps work offline and cannot be SIM-swapped easily","SMS is always safer","Both are useless"],0],
+["Before clicking a shortened link you should?",["Preview where it goes","Click fast","Share it first"],0]
+];
+function todayKey(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
+function dayNum(){var d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000);}
+var idx=dayNum()%BANK.length, item=BANK[idx];
+var doneKey='hub_dc_'+todayKey();
+document.getElementById('dcMeta').textContent='Day '+(idx+1)+' challenge - 100 points - streak matters, come back tomorrow.';
+document.getElementById('dcQ').textContent=item[0];
+var box=document.getElementById('dcOpts'), msg=document.getElementById('dcMsg');
+var already=false; try{already=localStorage.getItem(doneKey)==='1';}catch(e){}
+item[1].forEach(function(opt,i){
+  var b=document.createElement('button'); b.className='hub-opt'; b.textContent=opt;
+  b.onclick=function(){
+    if(already){msg.textContent='You already completed today. Come back tomorrow for the next challenge.';return;}
+    if(i===item[2]){
+      b.classList.add('right'); already=true;
+      try{localStorage.setItem(doneKey,'1');}catch(e){}
+      var pts=window.HubFX?HubFX.addPoints(100):100;
+      var streak=1,last=null;
+      try{last=localStorage.getItem('hub_dc_last');streak=parseInt(localStorage.getItem('hub_dc_streak')||'0',10);}catch(e){}
+      var y=new Date(Date.now()-86400000);var yk=y.getFullYear()+'-'+(y.getMonth()+1)+'-'+y.getDate();
+      streak=(last===yk)?streak+1:1;
+      try{localStorage.setItem('hub_dc_last',todayKey());localStorage.setItem('hub_dc_streak',String(streak));}catch(e){}
+      msg.textContent='Correct. +100 points. Total points: '+pts+'. Streak: '+streak+' day(s).';
+      if(window.HubSFX)HubSFX.success();
+      document.getElementById('dcShare').style.display='block';
+      if(window.HubShare)HubShare.mount(document.getElementById('dcShareBox'),
+        {title:'DAILY CHALLENGE COMPLETED',score:'+100',line:streak+' day streak - Level up on CyberSec Hub'});
+    }else{
+      b.classList.add('wrong'); msg.textContent='Not correct. Think like a defender and try again.';
+      if(window.HubSFX)HubSFX.wrong();
+    }
+  };
+  box.appendChild(b);
+});
+if(already){msg.textContent='You already completed today. Come back tomorrow for the next challenge.';
+  document.getElementById('dcShare').style.display='block';
+  if(window.HubShare)HubShare.mount(document.getElementById('dcShareBox'),
+    {title:'DAILY CHALLENGE COMPLETED',score:'+100',line:'Come back tomorrow - CyberSec Hub'});}
+</script>
+</main>
+<footer class="hub-page" style="text-align:center">
+<p><a href="https://anwaardigital.com/">Anwaar Digital</a> |
+<a href="https://freetools.anwaardigital.com/">Anwaar Free Tools</a> |
+<a href="https://cybersechub.anwaardigital.com/">CyberSec Hub</a> |
+<a href="https://globalstream.anwaardigital.com/">GlobalStream</a></p>
+<p>Developed by <strong style="color:#ff2a2a">Malik Muhammad Anwaar</strong></p>
+<p>Last updated: 24 December 2026</p></footer>
+<script src="/cookie-consent.js"></script>
+</body></html>
