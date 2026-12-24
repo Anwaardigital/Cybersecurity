@@ -3,7 +3,7 @@
 (function () {
   'use strict';
   if (window.__hubFx) return; window.__hubFx = true;
-  var MASCOT = window.HUB_MASCOT || '/exams/mascot.jpg';
+  var MASCOT = window.HUB_MASCOT || '/exams/mascot.svg';
   var soundOn = true;
   try { soundOn = localStorage.getItem('hub_sound') !== 'off'; } catch (e) {}
   var AC = null;

@@ -79,7 +79,7 @@
         var img = new Image();
         img.onload = function () { render(o, img); };
         img.onerror = function () { render(o, null); };
-        img.src = window.HUB_MASCOT || '/exams/mascot.jpg';
+        img.src = window.HUB_MASCOT || '/exams/mascot.svg';
         if (window.HubSFX) window.HubSFX.success();
       });
       function render(o, img) {
