@@ -14,6 +14,11 @@ Sitemap: https://cybersechub.anwaardigital.com/sitemap.xml
 
 ## Key pages
 
+- [Daily Challenge](https://cybersechub.anwaardigital.com/daily-challenge.html): one cybersecurity question every day, points and streak, shareable skull picture
+- [My Progress](https://cybersechub.anwaardigital.com/my-progress.html): points, level and streak saved in the browser
+- [Security Score](https://cybersechub.anwaardigital.com/security-score.html): 10 questions, score out of 100, first fixes
+- [Share Picture](https://cybersechub.anwaardigital.com/share.html): skull share picture for WhatsApp status, Facebook, Instagram, LinkedIn, Messenger and Twitter
+
 - [CyberSec Hub homepage](https://cybersechub.anwaardigital.com/): guides, learning paths, missions, exams and free tools
 - [About CyberSec Hub](https://cybersechub.anwaardigital.com/about.html): mission, ethics, and the founder
 - [Cybersecurity FAQ](https://cybersechub.anwaardigital.com/faq.html): 20 honest answers for beginners
