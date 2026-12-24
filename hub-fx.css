@@ -65,3 +65,14 @@ canvas.hub-canvas{max-width:100%;border:1px solid rgba(255,42,42,.6);border-radi
 /* footer floats overlap fix 24 Dec: fixed buttons must not cover footer text */
 footer{padding-bottom:130px!important}
 footer .social,footer .socials,footer .footer-social{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* mobile friendly fix 24 Dec: no horizontal overflow, cards stack on phone */
+html,body{overflow-x:clip;max-width:100%}
+.stats{flex-wrap:wrap}
+.hub-cards{box-sizing:border-box;width:100%}
+@media(max-width:640px){.hub-cards{grid-template-columns:1fr;padding:0 14px}.hub-hero-skull{width:min(62vw,300px)}}
+
+/* floating buttons overlap fix 24 Dec: each button its own place */
+.wa-float{bottom:82px!important}
+.ai-btn{bottom:62px!important}
+.backtop{bottom:126px!important}
